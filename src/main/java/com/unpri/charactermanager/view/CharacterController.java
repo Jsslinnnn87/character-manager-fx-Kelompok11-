@@ -98,7 +98,8 @@ public class CharacterController {
                 Label card = new Label(String.format("%s  •  %s  •  Level %d  •  HP %d  •  ATK %d",
                         character.getName(), character.getType(), character.getLevel(),
                         character.getHitPoints(), character.getAttackPower()));
-                card.setStyle("-fx-background-color: white; -fx-border-color: #d5d8dc; "
+                card.setStyle("-fx-background-color: white; -fx-text-fill: #1e293b; "
+                        + "-fx-border-color: #d5d8dc; "
                         + "-fx-border-radius: 6; -fx-background-radius: 6;");
                 card.setPadding(new Insets(10));
                 card.setMaxWidth(Double.MAX_VALUE);
