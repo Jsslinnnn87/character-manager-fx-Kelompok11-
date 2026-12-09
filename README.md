@@ -122,3 +122,16 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 - Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 - Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 - Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
+
+## Kontribusi
+
+Setiap anggota mengerjakan fitur pada branch masing-masing:
+
+```bash
+git switch -c feature/nama-fitur
+git add .
+git commit -m "feat: jelaskan perubahan"
+git push -u origin feature/nama-fitur
+```
+
+Setelah selesai, buat Pull Request dari branch fitur menuju `main` dan mintalah satu anggota lain melakukan review serta approval.
