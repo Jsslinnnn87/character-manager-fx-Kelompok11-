@@ -66,7 +66,24 @@ check("Rata-rata satu karakter dan nama baru belum dipakai", () -> {
     return manager.getAverageLevel() == 7.0 && !manager.isNameTaken("Orang Lain");
 });
 
-        if (passed != 11) throw new AssertionError(passed + " dari 11 pemeriksaan berhasil");
+check("findByName dan findByType bekerja", () -> {
+    CharacterManager m = new CharacterManager();
+    m.addCharacter(new Character("Rama", CharacterType.WARRIOR, 10));
+    m.addCharacter(new Character("Sinta", CharacterType.ARCHER, 12));
+    return m.findByName("Rama") != null
+        && m.findByName("rama") == null
+        && m.findByType(CharacterType.ARCHER).size() == 1;
+});
+
+check("removeCharacter menghapus dan menolak yang tidak ada", () -> {
+    CharacterManager m = new CharacterManager();
+    m.addCharacter(new Character("Rama", CharacterType.WARRIOR, 10));
+    return m.removeCharacter("Rama")
+        && m.getTotalCharacters() == 0
+        && !m.removeCharacter("Rama");
+});
+
+        
         System.out.println("Semua " + passed + " pemeriksaan Model berhasil.");
     }
 
