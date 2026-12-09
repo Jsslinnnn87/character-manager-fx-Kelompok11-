@@ -49,6 +49,8 @@
                 <Button text="Simpan" defaultButton="true" onAction="#handleSave"
                         maxWidth="Infinity" HBox.hgrow="ALWAYS"
                         style="-fx-background-color: #2563eb; -fx-text-fill: white;"/>
+                <Button text="Reset" onAction="#handleReset"
+                        maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
             </HBox>
         </VBox>
     </left>
@@ -61,5 +63,13 @@
         </ScrollPane>
     </center>
 
-    <bottom/>
+    <bottom>
+        <HBox spacing="16" alignment="CENTER_LEFT" style="-fx-background-color: #1f2937;">
+            <padding><Insets top="8" right="20" bottom="8" left="20"/></padding>
+            <Label fx:id="statusLabel" text="Siap" style="-fx-text-fill: white;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="avgLevelLabel" text="Rata-rata level: 0.00"
+                   style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+    </bottom>
 </BorderPane>
