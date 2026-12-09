@@ -60,5 +60,22 @@ public class CharacterController {
             messageLabel.setText("Level harus 1-99");
             return;
         }
+
+        if (manager.isNameTaken(name)) {
+            messageLabel.setText("Nama sudah digunakan");
+            return;
+        }
+
+        try {
+            Character character = new Character(name, type, level);
+            if (manager.addCharacter(character)) {
+                messageLabel.setText("Karakter berhasil disimpan");
+                refreshList();
+            } else {
+                messageLabel.setText("Nama sudah digunakan");
+            }
+        } catch (IllegalArgumentException ex) {
+            messageLabel.setText(ex.getMessage());
+        }
     }
 }
