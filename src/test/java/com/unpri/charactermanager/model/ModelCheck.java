@@ -34,10 +34,6 @@ public class ModelCheck {
             return manager.getTotalCharacters() == 1;
         });
 
-        check("Rata-rata level kosong adalah nol", () -> {
-            return new CharacterManager().getAverageLevel() == 0.0;
-        });
-
         check("Rata-rata level dihitung dengan benar", () -> {
             CharacterManager manager = new CharacterManager();
             manager.addCharacter(new Character("A", CharacterType.HEALER, 10));
@@ -83,6 +79,28 @@ check("removeCharacter menghapus dan menolak yang tidak ada", () -> {
         && !m.removeCharacter("Rama");
 });
 
+check("Level 0 ditolak", () -> {
+    try { new Character("Nol", CharacterType.WARRIOR, 0); return false; }
+    catch (IllegalArgumentException ex) { return ex.getMessage().equals("Level harus 1-99"); }
+});
+
+check("Tipe karakter null ditolak", () -> {
+    try { new Character("Tanpa Role", null, 10); return false; }
+    catch (IllegalArgumentException ex) { return true; }
+});
+
+check("Karakter valid tersimpan di Manager", () -> {
+    CharacterManager m = new CharacterManager();
+    boolean ok = m.addCharacter(new Character("Arjuna", CharacterType.WARRIOR, 5));
+    return ok && m.getTotalCharacters() == 1
+        && m.getAllCharacters().get(0).getName().equals("Arjuna");
+});
+
+check("Daftar kosong: jumlah 0 dan rata-rata 0", () -> {
+    CharacterManager m = new CharacterManager();
+    return m.getTotalCharacters() == 0 && m.getAverageLevel() == 0.0
+        && m.getAllCharacters().isEmpty();
+});
         
         System.out.println("Semua " + passed + " pemeriksaan Model berhasil.");
     }
