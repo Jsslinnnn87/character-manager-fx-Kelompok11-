@@ -38,12 +38,27 @@ public class CharacterController {
 
     @FXML
     public void handleSave() {
-    }
+        if (manager == null) {
+            messageLabel.setText("Manager belum siap");
+            return;
+        }
 
-    @FXML
-    public void handleReset() {
-    }
+        String name = nameField.getText() == null ? "" : nameField.getText().trim();
+        if (name.isEmpty()) {
+            messageLabel.setText("Nama wajib diisi");
+            return;
+        }
 
-    public void refreshList() {
+        CharacterType type = typeCombo.getValue();
+        if (type == null) {
+            messageLabel.setText("Role wajib dipilih");
+            return;
+        }
+
+        Integer level = levelSpinner.getValue();
+        if (level == null) {
+            messageLabel.setText("Level harus 1-99");
+            return;
+        }
     }
 }
