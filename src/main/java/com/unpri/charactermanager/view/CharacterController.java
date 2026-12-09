@@ -10,6 +10,7 @@ import javafx.scene.control.Spinner;
 import javafx.scene.control.SpinnerValueFactory;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.VBox;
+import javafx.geometry.Insets;
 
 public class CharacterController {
 
@@ -29,6 +30,7 @@ public class CharacterController {
         typeCombo.setItems(FXCollections.observableArrayList(CharacterType.values()));
         levelSpinner.setValueFactory(new SpinnerValueFactory.IntegerSpinnerValueFactory(1, 99, 1));
         levelSpinner.setEditable(true);
+        refreshList();
     }
 
     public void setManager(CharacterManager manager) {
@@ -43,6 +45,13 @@ public class CharacterController {
         levelSpinner.getValueFactory().setValue(1);
         messageLabel.setText("");
     }
+
+    @FXML
+    public void handleSave() {
+        if (manager == null) {
+            messageLabel.setText("Manager belum siap");
+            return;
+        }
 
         String name = nameField.getText() == null ? "" : nameField.getText().trim();
         if (name.isEmpty()) {
