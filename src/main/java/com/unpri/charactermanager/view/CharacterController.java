@@ -37,11 +37,12 @@ public class CharacterController {
     }
 
     @FXML
-    public void handleSave() {
-        if (manager == null) {
-            messageLabel.setText("Manager belum siap");
-            return;
-        }
+    public void handleReset() {
+        nameField.clear();
+        typeCombo.getSelectionModel().clearSelection();
+        levelSpinner.getValueFactory().setValue(1);
+        messageLabel.setText("");
+    }
 
         String name = nameField.getText() == null ? "" : nameField.getText().trim();
         if (name.isEmpty()) {
