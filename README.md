@@ -56,9 +56,9 @@ View (klik Simpan)
 
 Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Builder.
 
-![Aplikasi kosong](docs/01-kosong.png)
-![Aplikasi berisi data](docs/02-data.png)
-![Pesan error validasi](docs/03-error.png)
+![Aplikasi kosong](docs/images/controller-1.png)
+![Aplikasi berisi data](docs/images/controller-3.png)
+![Pesan error validasi](docs/images/controller-2.png)
 ![Scene Builder](docs/04-scene-builder.png)
 
 ## Bukti Model Bersih
@@ -121,4 +121,4 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 
 - Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 - Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
+- Slavia: `[https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing]`
