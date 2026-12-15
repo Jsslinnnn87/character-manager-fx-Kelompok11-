@@ -59,7 +59,7 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 ![Aplikasi kosong](docs/01-kosong.png)
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
-![Scene Builder](Scene Builder.png)
+![Scene Builder](docs/04-scene-builder.png)
 
 ## Bukti Model Bersih
 
@@ -108,7 +108,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
   - PR Controller direview oleh View Manager
 - Tag rilis: `v0.7`
 - Dosen collaborator: `evtaindra`
-- Repository: `[]`
+- Repository: `[https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-.git]`
 - Pull Request yang sudah merged: `[Belum diisi]`
 
 ## Pembagian Kerja
@@ -120,18 +120,5 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 ## Analisis Individu
 
 - Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Bona Stiven: `[https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f]`
+- Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 - Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-
-## Kontribusi
-
-Setiap anggota mengerjakan fitur pada branch masing-masing:
-
-```bash
-git switch -c feature/nama-fitur
-git add .
-git commit -m "feat: jelaskan perubahan"
-git push -u origin feature/nama-fitur
-```
-
-Setelah selesai, buat Pull Request dari branch fitur menuju `main` dan mintalah satu anggota lain melakukan review serta approval.
