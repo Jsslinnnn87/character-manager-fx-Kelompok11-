@@ -67,7 +67,7 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
 ```
 
-Hasil: tidak ada hasil.
+![Aplikasi berisi data](02-data.png)
 
 ## Uji Model
 
@@ -87,7 +87,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 | 2 | Level 0 | Pesan "Level harus 1-99" | Pesan ditampilkan | Controller/Model |
 | 3 | Level 100 | Pesan "Level harus 1-99" | Pesan ditampilkan | Model |
 | 4 | Tipe kosong | Pesan "Role wajib dipilih" | Pesan ditampilkan | Controller |
-| 5 | Mage level 61 | Pesan Mage tidak boleh melebihi level 60 | Pesan ditampilkan | Model |
+| 5 | Mage level 61 | Level MAGE maksimal 60 | Pesan ditampilkan | Model |
 | 6 | Nama valid dan tipe valid | Karakter tersimpan dan kartu tampil | Kartu bertambah | Model + Controller + View |
 | 7 | Nama duplikat dengan kapital berbeda | Pesan "Nama sudah digunakan" | Pesan ditampilkan | Model + Controller |
 | 8 | Daftar kosong | Jumlah 0 dan rata-rata 0.00 | Status kosong benar | Model + Controller |
@@ -119,6 +119,6 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 
 ## Analisis Individu
 
-- Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
+- Jesslyn: [https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing]
 - Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 - Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`

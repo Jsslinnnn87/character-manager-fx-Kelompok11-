@@ -23,6 +23,21 @@ Kebutuhan Controller -> method Model:
 | Jumlah | `getTotalCharacters()` |
 | Rata-rata level | `getAverageLevel()` |
 
+Aturan dan exception (`IllegalArgumentException`, pesan ditampilkan Controller apa adanya):
+
+| Aturan | Dilempar oleh | Pesan |
+|---|---|---|
+| Nama kosong | `new Character` | Nama tidak boleh kosong |
+| Tipe null | `new Character` | Role wajib dipilih |
+| Level di luar 1-99 | `new Character` | Level harus 1-99 |
+| Mage level di atas 60 | `new Character` | Mage tidak boleh melebihi level 60 |
+| Daftar sudah 20 karakter | `addCharacter` | Daftar penuh (maksimal 20 karakter) |
+
+- `isNameTaken` tidak membedakan huruf besar/kecil. `addCharacter` mengembalikan `false` untuk nama duplikat.
+- `getAllCharacters()` mengembalikan salinan list.
+- `getAverageLevel()` sudah ada sejak v0.6, tidak ada method baru.
+- Method `findByName`, `removeCharacter`, `findByType`, dan `getTypeDistribution` ada tetapi tidak dipakai di sprint ini.
+
 Model tidak mengimpor `javafx.*` maupun `javax.swing.*`. Aturan nama, tipe, level, dan koleksi tetap berada di Model.
 
 ## 2. View / FXML
