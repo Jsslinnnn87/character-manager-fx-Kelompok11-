@@ -119,6 +119,6 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 
 ## Analisis Individu
 
-- Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Slavia: `[https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing]`
+- Jesslyn: [Analisis Model Manager](https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing)
+- Bona Stiven: [Analisis FXML](https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f)
+- Slavia: [Analisis Controller](https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing)
