@@ -7,7 +7,7 @@ Mata Kuliah Java Visual (SIH-6406) · UNPRI Prodi Sistem Informasi.
 
 | Nama | NIM | Peran | Username GitHub | Branch |
 |---|---|---|---|---|
-| Jesslyn | `253303621224` | Model Manager | `[Jsslinnnn87]` | `feature/model` |
+| Jesslin | `253303621224` | Model Manager | `[Jsslinnnn87]` | `feature/model` |
 | Bona Stiven | `253303621216` | View Manager | `[bonastiven09-create]` | `feature/view` |
 | Slavia | `253303621221` | Controller Manager | `[41hourly]` | `feature/controller` |
 
@@ -67,7 +67,7 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
 ```
 
-Hasil: tidak ada hasil.
+![Aplikasi berisi data](02-data.png)
 
 ## Uji Model
 
@@ -87,7 +87,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 | 2 | Level 0 | Pesan "Level harus 1-99" | Pesan ditampilkan | Controller/Model |
 | 3 | Level 100 | Pesan "Level harus 1-99" | Pesan ditampilkan | Model |
 | 4 | Tipe kosong | Pesan "Role wajib dipilih" | Pesan ditampilkan | Controller |
-| 5 | Mage level 61 | Pesan Mage tidak boleh melebihi level 60 | Pesan ditampilkan | Model |
+| 5 | Mage level 61 | Level MAGE maksimal 60 | Pesan ditampilkan | Model |
 | 6 | Nama valid dan tipe valid | Karakter tersimpan dan kartu tampil | Kartu bertambah | Model + Controller + View |
 | 7 | Nama duplikat dengan kapital berbeda | Pesan "Nama sudah digunakan" | Pesan ditampilkan | Model + Controller |
 | 8 | Daftar kosong | Jumlah 0 dan rata-rata 0.00 | Status kosong benar | Model + Controller |
@@ -107,18 +107,18 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
   - PR View direview oleh Model Manager
   - PR Controller direview oleh View Manager
 - Tag rilis: `v0.7`
-- Dosen collaborator: `evtaindra`
-- Repository: `[https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-.git]`
+- Dosen collaborator: [evtaindra](https://github.com/evtaindra)
+- Repository: [character-manager-fx-Kelompok11](https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-)
 - Pull Request yang sudah merged: `[Belum diisi]`
 
 ## Pembagian Kerja
 
-- Jesslyn bertanggung jawab atas Model dan `ModelCheck`.
+- Jesslin bertanggung jawab atas Model dan `ModelCheck`.
 - Bona Stiven bertanggung jawab atas FXML dan tampilan Scene Builder.
 - Slavia bertanggung jawab atas Maven, aplikasi, dan Controller.
 
 ## Analisis Individu
 
-- Jesslyn: [Analisis Model Manager](https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing)
+- Jesslin: [Analisis Model Manager](https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing)
 - Bona Stiven: [Analisis FXML](https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f)
 - Slavia: [Analisis Controller](https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing)
