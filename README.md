@@ -7,7 +7,7 @@ Mata Kuliah Java Visual (SIH-6406) · UNPRI Prodi Sistem Informasi.
 
 | Nama | NIM | Peran | Username GitHub | Branch |
 |---|---|---|---|---|
-| Jesslyn | `253303621224` | Model Manager | `[Jsslinnnn87]` | `feature/model` |
+| Jesslin | `253303621224` | Model Manager | `[Jsslinnnn87]` | `feature/model` |
 | Bona Stiven | `253303621216` | View Manager | `[bonastiven09-create]` | `feature/view` |
 | Slavia | `253303621221` | Controller Manager | `[41hourly]` | `feature/controller` |
 
@@ -56,9 +56,9 @@ View (klik Simpan)
 
 Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Builder.
 
-![Aplikasi kosong](docs/01-kosong.png)
-![Aplikasi berisi data](docs/02-data.png)
-![Pesan error validasi](docs/03-error.png)
+![Aplikasi kosong](docs/images/controller-1.png)
+![Aplikasi berisi data](docs/images/controller-3.png)
+![Pesan error validasi](docs/images/controller-2.png)
 ![Scene Builder](docs/04-scene-builder.png)
 
 ## Bukti Model Bersih
@@ -107,18 +107,18 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
   - PR View direview oleh Model Manager
   - PR Controller direview oleh View Manager
 - Tag rilis: `v0.7`
-- Dosen collaborator: `evtaindra`
-- Repository: `[]`
+- Dosen collaborator: [evtaindra](https://github.com/evtaindra)
+- Repository: [character-manager-fx-Kelompok11](https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-)
 - Pull Request yang sudah merged: `[Belum diisi]`
 
 ## Pembagian Kerja
 
-- Jesslyn bertanggung jawab atas Model dan `ModelCheck`.
+- Jesslin bertanggung jawab atas Model dan `ModelCheck`.
 - Bona Stiven bertanggung jawab atas FXML dan tampilan Scene Builder.
 - Slavia bertanggung jawab atas Maven, aplikasi, dan Controller.
 
 ## Analisis Individu
 
-- Jesslyn: [https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing]
-- Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
+- Jesslin: [Analisis Model Manager](https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing)
+- Bona Stiven: [Analisis FXML](https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f)
+- Slavia: [Analisis Controller](https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing)
