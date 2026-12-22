@@ -109,7 +109,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 - Tag rilis: `v0.7`
 - Dosen collaborator: [evtaindra](https://github.com/evtaindra)
 - Repository: [character-manager-fx-Kelompok11](https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-)
-- Pull Request yang sudah merged: `[Belum diisi]`
+- Pull Request yang sudah merged: `[Model, View, Controller]`
 
 ## Pembagian Kerja
 
@@ -120,5 +120,5 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 ## Analisis Individu
 
 - Jesslin: [Analisis Model Manager](https://docs.google.com/document/d/1orZ6-q_-BQZYATpt7WcstDyqqUcDcZkjfxKBYHqABsQ/edit?usp=sharing)
-- Bona Stiven: [Analisis FXML](https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f)
+- Bona Stiven: [Analisis FXML](https://docs.google.com/document/d/1rBGK9K0qtS5t40vsj1ObZb22PrMIHIFz/edit?usp=sharing&ouid=103863794016157285371&rtpof=true&sd=true)
 - Slavia: [Analisis Controller](https://docs.google.com/document/d/1aI54PVYePBqrSCsLI6ElmoPN-j-vUh-Re_mdruHPBZ4/edit?usp=sharing)
