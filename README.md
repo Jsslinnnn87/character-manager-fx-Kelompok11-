@@ -120,7 +120,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 ## Analisis Individu
 
 - Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Bona Stiven: `[https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f]`
+- Bona Stiven: `[https://docs.google.com/document/d/1rBGK9K0qtS5t40vsj1ObZb22PrMIHIFz/edit?usp=sharing&ouid=103863794016157285371&rtpof=true&sd=true]`
 - Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
 
 ## Kontribusi
