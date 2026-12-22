@@ -59,7 +59,7 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 ![Aplikasi kosong](docs/01-kosong.png)
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
-![Scene Builder](Scene Builder.png)
+![Scene Builder](Scene_Builder.png)
 
 ## Bukti Model Bersih
 
