@@ -108,8 +108,8 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
   - PR Controller direview oleh View Manager
 - Tag rilis: `v0.7`
 - Dosen collaborator: `evtaindra`
-- Repository: `[]`
-- Pull Request yang sudah merged: `[Belum diisi]`
+- Repository: `[https://github.com/Jsslinnnn87/character-manager-fx-Kelompok11-.git]`
+- Pull Request yang sudah merged: `[Model, View, Controller]`
 
 ## Pembagian Kerja
 
